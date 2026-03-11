@@ -1,0 +1,375 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A1000001 /* ProEditXApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000001 /* ProEditXApp.swift */; };
+		A1000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000002 /* ContentView.swift */; };
+		A1000003 /* PhotoEditTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000003 /* PhotoEditTabView.swift */; };
+		A1000004 /* VideoEditTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000004 /* VideoEditTabView.swift */; };
+		A1000005 /* CloudProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000005 /* CloudProjectsView.swift */; };
+		A1000006 /* MaskingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000006 /* MaskingView.swift */; };
+		A1000007 /* LiveCameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000007 /* LiveCameraView.swift */; };
+		A1000008 /* ToolType.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000008 /* ToolType.swift */; };
+		A1000009 /* EditLayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000009 /* EditLayer.swift */; };
+		A100000A /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000A /* Preset.swift */; };
+		A100000B /* BeautyTools.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000B /* BeautyTools.swift */; };
+		A100000C /* LayerStackService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000C /* LayerStackService.swift */; };
+		A100000D /* CIContextManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000D /* CIContextManager.swift */; };
+		A100000E /* VideoProcessor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000E /* VideoProcessor.swift */; };
+		A100000F /* AIRemoveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A200000F /* AIRemoveService.swift */; };
+		A1000010 /* SupabaseAuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000010 /* SupabaseAuthService.swift */; };
+		A1000011 /* IAPManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000011 /* IAPManager.swift */; };
+		A1000012 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A2000012 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A2000000 /* ProEditX.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProEditX.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A2000001 /* ProEditXApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProEditXApp.swift; sourceTree = "<group>"; };
+		A2000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A2000003 /* PhotoEditTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoEditTabView.swift; sourceTree = "<group>"; };
+		A2000004 /* VideoEditTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoEditTabView.swift; sourceTree = "<group>"; };
+		A2000005 /* CloudProjectsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudProjectsView.swift; sourceTree = "<group>"; };
+		A2000006 /* MaskingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaskingView.swift; sourceTree = "<group>"; };
+		A2000007 /* LiveCameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCameraView.swift; sourceTree = "<group>"; };
+		A2000008 /* ToolType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolType.swift; sourceTree = "<group>"; };
+		A2000009 /* EditLayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditLayer.swift; sourceTree = "<group>"; };
+		A200000A /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
+		A200000B /* BeautyTools.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BeautyTools.swift; sourceTree = "<group>"; };
+		A200000C /* LayerStackService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayerStackService.swift; sourceTree = "<group>"; };
+		A200000D /* CIContextManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CIContextManager.swift; sourceTree = "<group>"; };
+		A200000E /* VideoProcessor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoProcessor.swift; sourceTree = "<group>"; };
+		A200000F /* AIRemoveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIRemoveService.swift; sourceTree = "<group>"; };
+		A2000010 /* SupabaseAuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupabaseAuthService.swift; sourceTree = "<group>"; };
+		A2000011 /* IAPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IAPManager.swift; sourceTree = "<group>"; };
+		A2000012 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A3000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A4000001 = {
+			isa = PBXGroup;
+			children = (
+				A4000002 /* ProEditX */,
+				A4000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A4000002 /* ProEditX */ = {
+			isa = PBXGroup;
+			children = (
+				A2000001 /* ProEditXApp.swift */,
+				A2000002 /* ContentView.swift */,
+				A4000004 /* Views */,
+				A4000005 /* Models */,
+				A4000006 /* Tools */,
+				A4000007 /* Services */,
+				A2000012 /* Assets.xcassets */,
+				A4000008 /* Info.plist */,
+			);
+			path = ProEditX;
+			sourceTree = "<group>";
+		};
+		A4000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000 /* ProEditX.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A4000004 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A2000003 /* PhotoEditTabView.swift */,
+				A2000004 /* VideoEditTabView.swift */,
+				A2000005 /* CloudProjectsView.swift */,
+				A2000006 /* MaskingView.swift */,
+				A2000007 /* LiveCameraView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A4000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A2000008 /* ToolType.swift */,
+				A2000009 /* EditLayer.swift */,
+				A200000A /* Preset.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A4000006 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				A200000B /* BeautyTools.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		A4000007 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A200000C /* LayerStackService.swift */,
+				A200000D /* CIContextManager.swift */,
+				A200000E /* VideoProcessor.swift */,
+				A200000F /* AIRemoveService.swift */,
+				A2000010 /* SupabaseAuthService.swift */,
+				A2000011 /* IAPManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A4000008 /* Info.plist */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Info.plist;
+			path = ProEditX/Info.plist;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A5000001 /* ProEditX */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A6000003 /* Build configuration list for PBXNativeTarget "ProEditX" */;
+			buildPhases = (
+				A5000002 /* Sources */,
+				A3000001 /* Frameworks */,
+				A5000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProEditX;
+			productName = ProEditX;
+			productReference = A2000000 /* ProEditX.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A6000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A5000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A6000002 /* Build configuration list for PBXProject "ProEditX" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A4000001;
+			productRefGroup = A4000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A5000001 /* ProEditX */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A5000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000012 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A5000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1000001 /* ProEditXApp.swift in Sources */,
+				A1000002 /* ContentView.swift in Sources */,
+				A1000003 /* PhotoEditTabView.swift in Sources */,
+				A1000004 /* VideoEditTabView.swift in Sources */,
+				A1000005 /* CloudProjectsView.swift in Sources */,
+				A1000006 /* MaskingView.swift in Sources */,
+				A1000007 /* LiveCameraView.swift in Sources */,
+				A1000008 /* ToolType.swift in Sources */,
+				A1000009 /* EditLayer.swift in Sources */,
+				A100000A /* Preset.swift in Sources */,
+				A100000B /* BeautyTools.swift in Sources */,
+				A100000C /* LayerStackService.swift in Sources */,
+				A100000D /* CIContextManager.swift in Sources */,
+				A100000E /* VideoProcessor.swift in Sources */,
+				A100000F /* AIRemoveService.swift in Sources */,
+				A1000010 /* SupabaseAuthService.swift in Sources */,
+				A1000011 /* IAPManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A7000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A7000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A7000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = A4X6BY7K89;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ProEditX/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ProEditX;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.proeditx.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A7000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				DEVELOPMENT_TEAM = A4X6BY7K89;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ProEditX/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ProEditX;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.proeditx.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A6000002 /* Build configuration list for PBXProject "ProEditX" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000001 /* Debug */,
+				A7000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A6000003 /* Build configuration list for PBXNativeTarget "ProEditX" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7000003 /* Debug */,
+				A7000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A6000001 /* Project object */;
+}

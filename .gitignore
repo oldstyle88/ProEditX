@@ -1,0 +1,15 @@
+# Xcode
+DerivedData/
+*.xcuserstate
+*.xcworkspace
+xcuserdata/
+
+# Config con chiavi (NON caricare su GitHub)
+Config.swift
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
